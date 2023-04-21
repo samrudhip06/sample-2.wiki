@@ -1,4 +1,4 @@
 | sr | srn |name | mobile no | photo |
 |----|-----|------|-----------|------|
-| 1. |02f|sam|898899889|IMG_20230421_092937482.jpg
+| 1. |02f|sam|898899889|https://raw.githubusercontent.com/samrudhip06/sample-2/main/IMG_20230421_092937482.jpg 
 
